@@ -1,0 +1,13 @@
+{
+  "name": "american-signals",
+  "displayName": "American Signals",
+  "version": "1.0.0",
+  "description": "U.S. state and local intelligence: what is happening across the United States, read from news into signals and stories, with the people, places, companies and agencies involved.",
+  "author": {
+    "name": "The Saving America Company LLC",
+    "url": "https://americansignals.ai"
+  },
+  "homepage": "https://americansignals.ai",
+  "privacyPolicyUrl": "https://americansignals.ai/privacy",
+  "icon": ".claude-plugin/icon.png"
+}
