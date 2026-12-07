@@ -19,9 +19,10 @@ description: "Read what a listed company's shares did after U.S. news about it, 
    next day) is other news in the same span: the move is neither the story's nor the filing's alone, so never say a
    filing brought, drove or explained it. `the day our record had it` has no order yet: say both
    happened that day.
-5. For the company itself, `entity_get`: `<price>` is its latest close and its last 5 and 20 trading days;
-   each `<filed>` 8-K shows its move from the close before its filing day; its first window, `filing day`, is the day
-   it was filed, not the day after.
+5. For the company itself, `entity_get`: `<price>` is its latest close and its last 5 and 20 trading days.
+   Each `<action>` is one action however many outlets told it, with its move from the close before the first time our
+   record or SEC held it; when its 8-K came first, and for each `<filed>` 8-K, the first window, `filing day`, is the
+   day it was filed, not the day after.
 6. A window says what followed, never why: a filing or a selloff in the same days is something that happened then,
    not a cause the record shows. Two moments make no pattern. Never forecast a price. If a tool says prices are for
    subscribers, say a paid plan shows them.
