@@ -6,7 +6,7 @@ description: "Track a company, agency, school district, utility or other organiz
 # Organization watch
 
 1. Find the organization with `signal_search` by its name (add `state` when given): it comes back in the entities block,
-   or as a `<companies>` card for a listed company (also by `$TICKER`), with its `entity_id`. Open it with `entity_get` to
+   or as a `<companies>` card for a listed company (also by its ticker after a dollar sign), with its `entity_id`. Open it with `entity_get` to
    confirm it is the one meant; a listed company's holds its actions with SEC links, the recent articles about it, its
    stories, and `told_in`.
 2. `entity_signals` for its signals in the window; also `signal_search` with its name, since not every mention is linked.

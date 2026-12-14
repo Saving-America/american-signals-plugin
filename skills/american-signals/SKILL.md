@@ -14,8 +14,8 @@ agencies involved, and to the articles each was read from.
 Names may carry a connector prefix.
 
 - `signal_search`: signals by words (`q`), `state`, `topic`, `place`, and dates (`day`, or `start` and `end`). Start here.
-  A listed company named in `q` (or a `$TICKER`) adds a `<companies>` card: its SEC facts, the actions its latest
-  8-Ks report, and its `entity_id`.
+  A listed company named in `q`, or its ticker after a dollar sign, adds a `<companies>` card: its SEC facts, the
+  actions its latest 8-Ks report, and its `entity_id`.
 - `signal_get`: one signal's source articles and related signals.
 - `story_get`: every telling of a story, across states and days.
 - People, organizations, agencies and companies named in `q` come back in its entities block and `<companies>` card,
@@ -35,7 +35,7 @@ Names may carry a connector prefix.
 2. Check each match against the question. Search returns its closest matches even when none is about it: a match can
    share words with the question and be about another place, body or action.
 3. Open the signals you rely on with `signal_get`. Cite a source article as [title](url) with the url the tool
-   returned; link a signal as its headline to https://app.americansignals.ai/s/<signal_ref>.
+   returned; show a signal as its headline, linked to its page as the connector's instructions give it.
 4. For how far a story spread, use `story_get`; for who is involved, the entities search returns and `entity_get`'s
    `connections`. For how many, `signal_counts`.
    For a listed company, open it with `entity_get` and cite a filing by its SEC link.

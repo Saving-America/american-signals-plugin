@@ -5,7 +5,7 @@ description: "Read what a listed company's shares did after U.S. news about it, 
 
 # Price after news
 
-1. Find the news: `signal_search` for the event (a `$TICKER` or the company's name shows its `<companies>` card),
+1. Find the news: `signal_search` for the event (its ticker after a dollar sign, or the company's name, shows its `<companies>` card),
    then `signal_get` on the signal. Its `<market>` lists each company it names or its story reaches.
 2. `<market>` can hold two starting points. `from="story"` starts at the close before the record first had the story
    (on `knew`); `from="signal"` starts at this telling's. For "after the news", use the story's start. Take every
