@@ -23,6 +23,9 @@ description: "Read what a listed company's shares did after U.S. news about it, 
    Each `<action>` is one action however many outlets told it, with its move from the close before the first time our
    record or SEC held it; when its 8-K came first, and for each `<filed>` 8-K, the first window, `filing day`, is the
    day it was filed, not the day after.
+   `<financials>` gives a figure to weigh the news against (a fine against the year's revenue and net income), each
+   with its period and filing. `<insiders>`, and `insiders` under a company in `<market>`, are its insiders' Form 4
+   trades: an open-market sale or buy is what someone did, and when, not why.
 6. A window says what followed, never why: a filing or a selloff in the same days is something that happened then,
    not a cause the record shows. Two moments make no pattern. Never forecast a price. If a tool says prices are for
    subscribers, say a paid plan shows them.
