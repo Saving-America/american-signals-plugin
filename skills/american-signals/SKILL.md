@@ -25,6 +25,8 @@ Names may carry a connector prefix.
   before), `actions` (each action once, with its headlines and its own 8-K), `insiders` (its Form 4 trades: who sold or
   bought, when, how much), `filings` by form, the recent `articles` about it, its `stories`, and `told_in`.
 - `company_actions`: actions across listed companies by kind, state and days, each once.
+- `insider_trades`: listed companies whose insiders bought or sold on the open market, by days, side, role, state
+  or industry, each with its trades' Form 4s and the stories our record has about it near the trades.
 - `signal_counts`: how many stories and signals, by state, topic, subtopic, day, week, month or entity.
 - `story_get` names the listed companies a story's articles are about (`companies:`), each with its `entity_id`.
 - `day_overview`, `state_overview`: a day across the country, or a state, at a glance.
@@ -41,5 +43,6 @@ Names may carry a connector prefix.
    `connections`. For how many, `signal_counts`.
    For a listed company, open it with `entity_get` and cite a filing by its SEC link. For a figure (revenue, net
    income, cash, debt), name its period and the filing it is from; debt comes as its parts, as filed.
+   For insiders buying or selling across companies, `insider_trades`; a trade is what someone did, and when, not why.
 5. The record holds the stories U.S. news covered enough to fire as signals, not every article. When it has nothing
    on the question, say so and use the other sources available in the conversation; keep each fact with its source.
