@@ -7,6 +7,7 @@ description: "Scan U.S. places and sectors for opportunities and risks with Amer
 
 1. Frame the scan: the sector or need, the places, and the window (the asker's, or the last 30 days).
 2. Run several `signal_search` queries by `topic`, words and `state` or `place`; one search rarely covers a scan.
+   For listed companies, `company_actions` by `sector` and `kind` lists what they did, each action once.
 3. For a story that recurs, `story_get` shows where else it was told and when.
 4. List each opportunity or risk with its place, date, who acts, and the source article from `signal_get`.
 5. Rank by what matters to the asker, keep sourced facts apart from judgement, and say what the record does not cover.

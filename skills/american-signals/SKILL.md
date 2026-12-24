@@ -24,7 +24,14 @@ Names may carry a connector prefix.
   company also its SEC page, `financials` (its latest year, quarter and balance from its own filings, beside the year
   before), `actions` (each action once, with its headlines and its own 8-K), `insiders` (its Form 4 trades: who sold or
   bought, when, how much), `filings` by form, the recent `articles` about it, its `stories`, and `told_in`.
-- `company_actions`: actions across listed companies by kind, state and days, each once.
+- `company_actions`: actions across listed companies by kind, sector, state, company and days, each once.
+  `kind`: results, deal, project or contract, cancelled or delayed, job cuts or closures, leadership change,
+  lawsuit, probe, regulator decision, local opposition, recall or incident, write-down or overrun, pricing,
+  financing, bankruptcy, accounting, listing notice, shareholder rights.
+  `sector`, the company's own: Communication Services, Consumer Discretionary, Consumer Staples, Energy,
+  Financials, Health Care, Industrials, Materials, Real Estate, Technology, Utilities.
+  `state` is one its articles name: an action the news gives no place (results, financing, a listing notice,
+  anything with only an 8-K) is under no state, so a state lists the actions placed there, not all of them.
 - `insider_trades`: listed companies whose insiders bought or sold on the open market, by days, side, role, state
   or industry, each with its trades' Form 4s and the stories our record has about it near the trades.
 - `signal_counts`: how many stories and signals, by state, topic, subtopic, day, week, month or entity.
@@ -43,6 +50,8 @@ Names may carry a connector prefix.
    `connections`. For how many, `signal_counts`.
    For a listed company, open it with `entity_get` and cite a filing by its SEC link. For a figure (revenue, net
    income, cash, debt), name its period and the filing it is from; debt comes as its parts, as filed.
+   For what the listed companies of a sector did (lawsuits, deals, job cuts, contracts), `company_actions` with
+   `sector` and `kind`, several of each in one call; `of` says how many match and `offset` reads on.
    For insiders buying or selling across companies, `insider_trades`; a trade is what someone did, and when, not why.
 5. The record holds the stories U.S. news covered enough to fire as signals, not every article. When it has nothing
    on the question, say so and use the other sources available in the conversation; keep each fact with its source.
