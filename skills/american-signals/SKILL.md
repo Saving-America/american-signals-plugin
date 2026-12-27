@@ -20,11 +20,17 @@ Names may carry a connector prefix.
 - `story_get`: every telling of a story, across states and days.
 - People, organizations, agencies and companies named in `q` come back in its entities block and `<companies>` card,
   each with an `entity_id`; `place_find` resolves a place. Then `entity_get` and `entity_signals`.
-- `entity_get`: who it is, its public records, and `connections` (who and what it is named with most). On a listed
-  company also its SEC page, `financials` (its latest year, quarter and balance from its own filings, beside the year
-  before), `actions` (each action once, with its headlines and its own 8-K), `insiders` (its Form 4 trades: who sold or
-  bought, when, how much), `filings` by form, the recent `articles` about it, its `stories`, and `told_in`.
-- `company_actions`: actions across listed companies by kind, sector, state, company and days, each once.
+- `entity_get`: who it is, its public records, and `connections` (who and what it is named with most). A listed
+  company opens by its `ticker` too. On a listed company also its SEC page, `financials` (its latest year, quarter and
+  balance from its own filings, beside the year before), `actions` (each action once, with its headlines and its own
+  8-K), `insiders` (its Form 4 trades: who sold or bought, when, how much), its parent and `subsidiaries` (by its
+  annual report), `holders` (who reported 5% or more of it) and `stakes` (what it reported 5% or more of), the largest
+  20 of each by the holder's latest Schedule 13D or 13G: the percent, the shares, the day it speaks for, the day
+  filed, active or passive, an active holder's stated purpose, and that it now reports under 5% when
+  it does. Also `filings` by form, the recent `articles` about it, its `stories`, and `told_in`. A fund or a person we hold as an entity has its
+  `stakes` too.
+- `company_actions`: actions across listed companies by kind, sector, state, company (its `entity_id` or `ticker`)
+  and days, each once.
   `kind`: results, deal, project or contract, cancelled or delayed, job cuts or closures, leadership change,
   lawsuit, probe, regulator decision, local opposition, recall or incident, write-down or overrun, pricing,
   financing, bankruptcy, accounting, listing notice, shareholder rights.
@@ -53,5 +59,8 @@ Names may carry a connector prefix.
    For what the listed companies of a sector did (lawsuits, deals, job cuts, contracts), `company_actions` with
    `sector` and `kind`, several of each in one call; `of` says how many match and `offset` reads on.
    For insiders buying or selling across companies, `insider_trades`; a trade is what someone did, and when, not why.
+   For who owns a company or what it owns (a parent, an activist, a large holder, a stake in another listed company),
+   `entity_get`'s `holders`, `stakes` and `subsidiaries`: a stake is what a filing reported as of its day,
+   and holdings that never reached 5% are not here, so say the day and cite the filing.
 5. The record holds the stories U.S. news covered enough to fire as signals, not every article. When it has nothing
    on the question, say so and use the other sources available in the conversation; keep each fact with its source.

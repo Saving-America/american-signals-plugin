@@ -25,7 +25,8 @@ description: "Read what a listed company's shares did after U.S. news about it, 
    day it was filed, not the day after.
    `<financials>` gives a figure to weigh the news against (a fine against the year's revenue and net income), each
    with its period and filing. `<insiders>`, and `insiders` under a company in `<market>`, are its insiders' Form 4
-   trades: an open-market sale or buy is what someone did, and when, not why.
+   trades: an open-market sale or buy is what someone did, and when, not why. `<holders>` says who holds 5% or more:
+   a 13D is an active holder with the purpose it stated, a 13G a passive one, each as of its filing's day.
 6. A window says what followed, never why: a filing or a selloff in the same days is something that happened then,
    not a cause the record shows. Two moments make no pattern. Never forecast a price. If a tool says prices are for
    subscribers, say a paid plan shows them.
