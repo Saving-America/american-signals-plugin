@@ -2,9 +2,9 @@
 
 U.S. state and local intelligence for Claude.
 
-American Signals keeps a record of what is happening across the United States. It reads local,
-state and national news into signals and stories, with the places, people, companies and agencies
-involved, and a link to every source.
+American Signals is intelligence on what is happening across the United States. It finds what
+stands out for a place and subject, in states, counties and cities, and keeps each finding as a
+signal, with the places, people, companies and agencies involved and a link to every source.
 
 This plugin does two things:
 

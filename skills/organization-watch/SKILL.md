@@ -1,6 +1,6 @@
 ---
 name: organization-watch
-description: "Track a company, agency, school district, utility or other organization across U.S. local and state news with American Signals: openings, closures, layoffs, expansions, contracts, lawsuits, permits, recalls, leadership changes, and who it is connected to. Use when someone asks what a named organization has been doing, where it is active, or what risks and openings it brings. Triggers: \"what's [company] doing in [state]\", \"any news on [agency]\", \"is [company] expanding or cutting\", \"who does [organization] work with\", \"who owns [company]\"."
+description: "Track a company, agency, school district, utility or other organization across U.S. states and localities with American Signals: openings, closures, layoffs, expansions, contracts, lawsuits, permits, recalls, leadership changes, and who it is connected to. Use when someone asks what a named organization has been doing, where it is active, or what risks and openings it brings. Triggers: \"what's [company] doing in [state]\", \"any news on [agency]\", \"is [company] expanding or cutting\", \"who does [organization] work with\", \"who owns [company]\"."
 ---
 
 # Organization watch
