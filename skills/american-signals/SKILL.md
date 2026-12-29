@@ -38,9 +38,11 @@ Names may carry a connector prefix.
   Financials, Health Care, Industrials, Materials, Real Estate, Technology, Utilities.
   `state` is one its articles name: an action the news gives no place (results, financing, a listing notice,
   anything with only an 8-K) is under no state, so a state lists the actions placed there, not all of them.
-  An action's headline links one of its own articles and `also` gives another outlet's: cite the action by them,
-  both when it has two, since one page may not open for a reader. Give the day of the page you cite. The row's day
-  is the day it was first reported, which can be after the event; the states are the ones its articles name.
+  An action's headline links one of its own articles: cite the action by that page. A row's day is the event's own
+  when its article states it, and `first reported` then gives the other; without `first reported` it is the day
+  first reported, which can be after the event. `happened in` is the state it happened in, when an article gives
+  one. A row's move names the company's sector fund beside the fund's own move. When rows remain, the opening tag
+  gives `next_offset`: pass it as `offset` to read on, since a first page is rarely the whole list.
 - `insider_trades`: listed companies whose insiders bought or sold, by days, side, role, state or industry, each
   with its trades' Form 4s and the stories our record has about it near the trades. SEC's codes cover the open
   market and private deals alike; a trade's footnote, when it has one, and the form's other lines that day
